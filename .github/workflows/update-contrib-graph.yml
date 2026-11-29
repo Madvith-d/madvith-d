@@ -1,0 +1,32 @@
+name: Regenerate Dune contribution graph
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch contributions
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api graphql -f query='query { user(login: "${{ github.repository_owner }}") { contributionsCollection { contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } } } } }' > /tmp/contrib.json
+
+      - name: Render SVG
+        run: python3 scripts/gen-contrib-graph.py /tmp/contrib.json assets/contrib-graph.svg
+
+      - name: Commit if changed
+        run: |
+          git config user.name "Shai-Hulud Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/contrib-graph.svg
+          git diff --cached --quiet || git commit -m "Update spice harvest graph [skip ci]"
+          git push

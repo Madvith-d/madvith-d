@@ -153,7 +153,7 @@
 
 <div align="center">
 
-![Madvith's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=madvith-d&hide_border=true&bg_color=00000000&color=CAA15F&line=E0A94E&point=F0A824&area=true&area_color=8A5A1E)
+<img src="assets/contrib-graph.svg" width="747" alt="Madvith's spice harvest — contribution graph"/>
 
 </div>
 
