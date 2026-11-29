@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="215" viewBox="0 0 410 215" role="img" aria-label="SIETCH CONFIG project card">
+<defs>
+<linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#2B1D0E"/><stop offset="100%" stop-color="#3A250D"/>
+</linearGradient>
+<linearGradient id="sunk3" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#E0A94E"/><stop offset="100%" stop-color="#F0A824"/>
+</linearGradient>
+</defs>
+<rect width="410" height="215" rx="10" fill="url(#bg3)"/>
+<rect x="3" y="3" width="404" height="209" rx="8" fill="none" stroke="#E0A94E" stroke-width="1.5" opacity="0.8"/>
+<rect x="8" y="8" width="394" height="199" rx="6" fill="none" stroke="#CAA15F" stroke-width="0.8" opacity="0.4"/>
+<path d="M0 200 C 80 185, 150 212, 230 198 C 310 186, 360 208, 410 196 L 410 215 L 0 215 Z" fill="#6B4514" opacity="0.55"/>
+<path d="M0 208 C 100 196, 200 214, 300 202 C 350 196, 380 208, 410 203 L 410 215 L 0 215 Z" fill="#6B4514" opacity="0.7"/>
+<g transform="translate(12 12)"><path d="M20 42 L35 24 L50 42" fill="none" stroke="#F0A824" stroke-width="2.5"/>
+<path d="M25 42 v12 h20 v-12" fill="none" stroke="#F0A824" stroke-width="2.5"/>
+<rect x="32" y="47" width="6" height="7" fill="#F0A824"/></g>
+<text x="72" y="36" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#F7E3B2" letter-spacing="2">SIETCH CONFIG</text>
+<text x="72" y="54" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#CAA15F">Home of the Fremen</text>
+<foreignObject x="14" y="76" width="382" height="72">
+<div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Georgia,serif;font-size:12.5px;line-height:1.35;color:#D9B26A;">Niri window-manager configs — a hidden desert shelter, tuned for survival.</div>
+</foreignObject>
+<rect x="14" y="178" width="57" height="20" rx="10" fill="url(#sunk3)" opacity="0.9"/>
+<text x="42" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#2B1D0E">Lua</text>
+<text x="396" y="192" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#CAA15F">▼ enter the dune</text>
+<circle cx="136" cy="190" r="1.3" fill="#E0A94E" opacity="0.18260569902128568"><animate attributeName="cy" values="195;170" dur="3.981602276567914s" repeatCount="indefinite" begin="3.7s"/><animate attributeName="opacity" values="0;0.18260569902128568;0" dur="3.981602276567914s" repeatCount="indefinite" begin="1.9s"/></circle>
+<circle cx="312" cy="190" r="1.3" fill="#E0A94E" opacity="0.15329199788871853"><animate attributeName="cy" values="195;170" dur="2.6638221480995328s" repeatCount="indefinite" begin="3.3s"/><animate attributeName="opacity" values="0;0.15329199788871853;0" dur="2.6638221480995328s" repeatCount="indefinite" begin="1.0s"/></circle>
+<circle cx="134" cy="190" r="1.3" fill="#E0A94E" opacity="0.32928700981710757"><animate attributeName="cy" values="195;170" dur="2.979360259988249s" repeatCount="indefinite" begin="2.2s"/><animate attributeName="opacity" values="0;0.32928700981710757;0" dur="2.979360259988249s" repeatCount="indefinite" begin="2.2s"/></circle>
+<circle cx="218" cy="190" r="1.3" fill="#E0A94E" opacity="0.18765410600588098"><animate attributeName="cy" values="195;170" dur="4.097670351360405s" repeatCount="indefinite" begin="2.5s"/><animate attributeName="opacity" values="0;0.18765410600588098;0" dur="4.097670351360405s" repeatCount="indefinite" begin="3.5s"/></circle>
+<circle cx="282" cy="190" r="1.3" fill="#E0A94E" opacity="0.15378668433318188"><animate attributeName="cy" values="195;170" dur="3.474841802218032s" repeatCount="indefinite" begin="3.1s"/><animate attributeName="opacity" values="0;0.15378668433318188;0" dur="3.474841802218032s" repeatCount="indefinite" begin="0.6s"/></circle>
+<circle cx="317" cy="190" r="1.3" fill="#E0A94E" opacity="0.3450191222708891"><animate attributeName="cy" values="195;170" dur="2.6069725733486497s" repeatCount="indefinite" begin="3.3s"/><animate attributeName="opacity" values="0;0.3450191222708891;0" dur="2.6069725733486497s" repeatCount="indefinite" begin="1.1s"/></circle>
+<circle cx="319" cy="190" r="1.3" fill="#E0A94E" opacity="0.3697032000638704"><animate attributeName="cy" values="195;170" dur="4.297059810164508s" repeatCount="indefinite" begin="2.9s"/><animate attributeName="opacity" values="0;0.3697032000638704;0" dur="4.297059810164508s" repeatCount="indefinite" begin="3.7s"/></circle>
+</svg>
