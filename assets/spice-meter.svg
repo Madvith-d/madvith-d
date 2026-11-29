@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="290" viewBox="0 0 700 290" role="img" aria-label="Spice saturation skill meter">
+  <defs>
+    <linearGradient id="spicefill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8a5a1e"/>
+      <stop offset="100%" stop-color="#f0a824"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="290" rx="12" fill="#2b1d0e"/>
+  <rect x="3" y="3" width="694" height="284" rx="10" fill="none" stroke="#e0a94e" stroke-width="1.5" opacity="0.7"/>
+
+  <text x="350" y="38" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#f7e3b2" letter-spacing="3">SPICE SATURATION</text>
+  <text x="350" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#caa15f">the dosage of the Melange, by discipline</text>
+
+  <g font-family="Georgia, serif" font-size="13" fill="#f7e3b2">
+    <text x="24" y="92">Web Sorcery</text>
+    <text x="676" y="92" text-anchor="end" fill="#e0a94e">88%</text>
+    <rect x="24" y="98" width="652" height="10" rx="5" fill="#3a250d"/>
+    <rect x="24" y="98" width="0" height="10" rx="5" fill="url(#spicefill)">
+      <animate attributeName="width" from="0" to="574" dur="1.6s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+    </rect>
+
+    <text x="24" y="140">Data Alchemy</text>
+    <text x="676" y="140" text-anchor="end" fill="#e0a94e">78%</text>
+    <rect x="24" y="146" width="652" height="10" rx="5" fill="#3a250d"/>
+    <rect x="24" y="146" width="0" height="10" rx="5" fill="url(#spicefill)">
+      <animate attributeName="width" from="0" to="509" dur="1.6s" begin="0.15s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+    </rect>
+
+    <text x="24" y="188">Systems &amp; the Voice</text>
+    <text x="676" y="188" text-anchor="end" fill="#e0a94e">72%</text>
+    <rect x="24" y="194" width="652" height="10" rx="5" fill="#3a250d"/>
+    <rect x="24" y="194" width="0" height="10" rx="5" fill="url(#spicefill)">
+      <animate attributeName="width" from="0" to="469" dur="1.6s" begin="0.3s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+    </rect>
+
+    <text x="24" y="236">Desert Survival (DevOps)</text>
+    <text x="676" y="236" text-anchor="end" fill="#e0a94e">65%</text>
+    <rect x="24" y="242" width="652" height="10" rx="5" fill="#3a250d"/>
+    <rect x="24" y="242" width="0" height="10" rx="5" fill="url(#spicefill)">
+      <animate attributeName="width" from="0" to="424" dur="1.6s" begin="0.45s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1"/>
+    </rect>
+  </g>
+
+  <text x="350" y="278" text-anchor="middle" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#8f5f1e">overdose causes prescience of edge cases</text>
+</svg>

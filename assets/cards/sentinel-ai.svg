@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="215" viewBox="0 0 410 215" role="img" aria-label="SENTINEL project card">
+<defs>
+<linearGradient id="bg0" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#2B1D0E"/><stop offset="100%" stop-color="#3A250D"/>
+</linearGradient>
+<linearGradient id="sunk0" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#E0A94E"/><stop offset="100%" stop-color="#F0A824"/>
+</linearGradient>
+</defs>
+<rect width="410" height="215" rx="10" fill="url(#bg0)"/>
+<rect x="3" y="3" width="404" height="209" rx="8" fill="none" stroke="#E0A94E" stroke-width="1.5" opacity="0.8"/>
+<rect x="8" y="8" width="394" height="199" rx="6" fill="none" stroke="#CAA15F" stroke-width="0.8" opacity="0.4"/>
+<path d="M0 200 C 80 185, 150 212, 230 198 C 310 186, 360 208, 410 196 L 410 215 L 0 215 Z" fill="#6B4514" opacity="0.55"/>
+<path d="M0 208 C 100 196, 200 214, 300 202 C 350 196, 380 208, 410 203 L 410 215 L 0 215 Z" fill="#6B4514" opacity="0.7"/>
+<g transform="translate(12 12)"><ellipse cx="35" cy="40" rx="18" ry="11" fill="none" stroke="#F0A824" stroke-width="2.5"/>
+<circle cx="35" cy="40" r="5.5" fill="#F0A824"/>
+<circle cx="35" cy="40" r="2" fill="#2B1D0E"/>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 1.5; 0 0" dur="3s" repeatCount="indefinite"/></g>
+<text x="72" y="36" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#F7E3B2" letter-spacing="2">SENTINEL</text>
+<text x="72" y="54" font-family="Georgia, serif" font-size="11.5" font-style="italic" fill="#CAA15F">Guardian of the Production Dunes</text>
+<foreignObject x="14" y="76" width="382" height="72">
+<div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Georgia,serif;font-size:12.5px;line-height:1.35;color:#D9B26A;">Incident-response agent that watches deployments, records evidence, rolls back regressions and opens draft PRs to purge defects.</div>
+</foreignObject>
+<rect x="14" y="178" width="120" height="20" rx="10" fill="url(#sunk0)" opacity="0.9"/>
+<text x="74" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" font-weight="bold" fill="#2B1D0E">TypeScript</text>
+<text x="396" y="192" text-anchor="end" font-family="Georgia, serif" font-size="11" fill="#CAA15F">▼ enter the dune</text>
+<circle cx="212" cy="190" r="1.3" fill="#E0A94E" opacity="0.2551428952077113"><animate attributeName="cy" values="195;170" dur="4.394886007350756s" repeatCount="indefinite" begin="1.0s"/><animate attributeName="opacity" values="0;0.2551428952077113;0" dur="4.394886007350756s" repeatCount="indefinite" begin="2.0s"/></circle>
+<circle cx="222" cy="190" r="1.3" fill="#E0A94E" opacity="0.3574632259147479"><animate attributeName="cy" values="195;170" dur="4.79558582946283s" repeatCount="indefinite" begin="3.9s"/><animate attributeName="opacity" values="0;0.3574632259147479;0" dur="4.79558582946283s" repeatCount="indefinite" begin="1.4s"/></circle>
+<circle cx="126" cy="190" r="1.3" fill="#E0A94E" opacity="0.22045946109992595"><animate attributeName="cy" values="195;170" dur="3.7617171395434754s" repeatCount="indefinite" begin="3.0s"/><animate attributeName="opacity" values="0;0.22045946109992595;0" dur="3.7617171395434754s" repeatCount="indefinite" begin="2.5s"/></circle>
+<circle cx="143" cy="190" r="1.3" fill="#E0A94E" opacity="0.2831409085221318"><animate attributeName="cy" values="195;170" dur="4.968148002582533s" repeatCount="indefinite" begin="2.8s"/><animate attributeName="opacity" values="0;0.2831409085221318;0" dur="4.968148002582533s" repeatCount="indefinite" begin="2.4s"/></circle>
+<circle cx="90" cy="190" r="1.3" fill="#E0A94E" opacity="0.3324579370650321"><animate attributeName="cy" values="195;170" dur="3.2753689232983314s" repeatCount="indefinite" begin="3.6s"/><animate attributeName="opacity" values="0;0.3324579370650321;0" dur="3.2753689232983314s" repeatCount="indefinite" begin="2.7s"/></circle>
+<circle cx="256" cy="190" r="1.3" fill="#E0A94E" opacity="0.23844783237981018"><animate attributeName="cy" values="195;170" dur="3.8995341975372506s" repeatCount="indefinite" begin="1.3s"/><animate attributeName="opacity" values="0;0.23844783237981018;0" dur="3.8995341975372506s" repeatCount="indefinite" begin="2.6s"/></circle>
+<circle cx="119" cy="190" r="1.3" fill="#E0A94E" opacity="0.2692524441381793"><animate attributeName="cy" values="195;170" dur="4.916515919426897s" repeatCount="indefinite" begin="3.5s"/><animate attributeName="opacity" values="0;0.2692524441381793;0" dur="4.916515919426897s" repeatCount="indefinite" begin="1.0s"/></circle>
+</svg>
