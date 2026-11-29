@@ -8,24 +8,13 @@
 
 ---
 
-> ### 🕯️ **The Litany against Bugs**
-> <details>
-> <summary><i>Recite before every deploy — click to unfold the deep desert…</i></summary>
->
-> *"I must not ship bugs.*
-> *Bugs are the mind-killer.*
-> *Bugs are the little-death that brings total obliteration.*
-> *I will face my failing tests.*
-> *I will permit them to pass over me and through me.*
-> *And when they have gone past, I will turn the inner eye to see their path.*
-> *Where the bugs have gone, there will be nothing. Only green CI will remain."*
-> </details>
+
 
 <p align="center">
   <img src="assets/divider.svg" width="860" alt="divider" />
 </p>
 
-## 🏜️ Walk Without Rhythm (Socials)
+## Walk Without Rhythm (Socials)
 
 <p align="center">
   <a href="https://instagram.com/mvo.ej"><img src="https://img.shields.io/badge/Instagram-2B1D0E?style=for-the-badge&logo=instagram&logoColor=E0A94E" alt="Instagram"/></a>
@@ -50,7 +39,7 @@
   <img src="assets/divider.svg" width="860" alt="divider" />
 </p>
 
-## 🗿 The Artifacts of the Imperium — Pinned Projects
+## The Artifacts of the Imperium — Pinned Projects
 
 <details open>
 <summary><b><i>Each artifact recovered from the deep desert. Click through to claim it.</i></b></summary>
@@ -89,7 +78,7 @@
   <img src="assets/divider.svg" width="860" alt="divider" />
 </p>
 
-## ⚔️ The Arsenal of House Atreides
+##  The Arsenal of House Atreides
 
 <details open>
 <summary><b>Languages of the Imperium</b></summary>
@@ -119,7 +108,7 @@
 ![Git](https://img.shields.io/badge/Git-2B1D0E?style=for-the-badge&logo=git&logoColor=E0A94E) ![GitHub](https://img.shields.io/badge/GitHub-2B1D0E?style=for-the-badge&logo=github&logoColor=E0A94E) ![Postman](https://img.shields.io/badge/Postman-2B1D0E?style=for-the-badge&logo=postman&logoColor=E0A94E) ![Vercel](https://img.shields.io/badge/Vercel-2B1D0E?style=for-the-badge&logo=vercel&logoColor=E0A94E) ![Render](https://img.shields.io/badge/Render-2B1D0E?style=for-the-badge&logo=render&logoColor=E0A94E)
 </details>
 
-### 🧪 Spice Saturation Levels
+### Spice Saturation Levels
 
 <p align="center">
   <img src="assets/spice-meter.svg" width="700" alt="Spice saturation skill meter" />
@@ -141,7 +130,7 @@
 
 </div>
 
-## 🏆 Trophies of the Jihad
+## Trophies of the Jihad
 
 <div align="center">
 
@@ -149,7 +138,7 @@
 
 </div>
 
-## 🐛 Ride the Shai-Hulud (Contribution Graph)
+## Ride the Shai-Hulud (Contribution Graph)
 
 <div align="center">
 
@@ -176,10 +165,7 @@
 > **The sleeper must awaken:** coffee. It is coffee. It was always coffee.
 > </details>
 
-<h3 align="center">
-  <em>"Fear is the mind-killer. Bugs are the code-killer. I will face my failing tests and let them pass."</em><br/><br/>
-  <sub>Long live the fighters! 🏜️</sub>
-</h3>
+
 
 ---
 
