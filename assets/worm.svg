@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="70" viewBox="0 0 860 70" role="img" aria-label="Sandworm crossing the desert">
+  <defs>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9a44e"/>
+      <stop offset="100%" stop-color="#8f5f1e"/>
+    </linearGradient>
+    <linearGradient id="worm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a3018"/>
+      <stop offset="100%" stop-color="#2b1a0a"/>
+    </linearGradient>
+  </defs>
+  <rect y="40" width="860" height="30" fill="url(#sand)"/>
+  <path d="M0 40 C 120 40, 140 14, 200 14 C 260 14, 280 40, 400 40 C 520 40, 540 14, 600 14 C 660 14, 680 40, 860 40 Z" fill="url(#sand)"/>
+  <path d="M60 40 c 20 -26, 60 -26, 80 0 Z" fill="url(#worm)"/>
+  <path d="M140 40 c 20 -26, 60 -26, 80 0 Z" fill="url(#worm)"/>
+  <path d="M700 40 c 20 -26, 60 -26, 80 0 Z" fill="url(#worm)"/>
+  <path d="M780 40 c 20 -26, 60 -26, 80 0 Z" fill="url(#worm)"/>
+  <g fill="#f0a824" opacity="0.9">
+    <circle cx="100" cy="28" r="2"/><circle cx="180" cy="28" r="2"/>
+    <circle cx="740" cy="28" r="2"/><circle cx="820" cy="28" r="2"/>
+  </g>
+  <path d="M0 40 H 860" stroke="#6b4514" stroke-width="1.5" opacity="0.5"/>
+</svg>
