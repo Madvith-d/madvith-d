@@ -22,6 +22,7 @@
 <text x="541" y="52" font-family="Georgia, serif" font-size="10" fill="#CAA15F">Sep</text>
 <text x="593" y="52" font-family="Georgia, serif" font-size="10" fill="#CAA15F">Oct</text>
 <text x="658" y="52" font-family="Georgia, serif" font-size="10" fill="#CAA15F">Nov</text>
+<text x="710" y="52" font-family="Georgia, serif" font-size="10" fill="#CAA15F">Dec</text>
 <text x="16" y="67" text-anchor="end" font-family="Georgia, serif" font-size="9.5" fill="#CAA15F">Mon</text>
 <text x="16" y="93" text-anchor="end" font-family="Georgia, serif" font-size="9.5" fill="#CAA15F">Wed</text>
 <text x="16" y="119" text-anchor="end" font-family="Georgia, serif" font-size="9.5" fill="#CAA15F">Fri</text>
@@ -374,6 +375,7 @@
 <rect x="697" y="123" width="11" height="11" rx="2.5" fill="#C08B36"/>
 <rect x="710" y="136" width="11" height="11" rx="2.5" fill="#F0A824"/>
 <rect x="710" y="58" width="11" height="11" rx="2.5" fill="#F0A824"/>
+<rect x="710" y="71" width="11" height="11" rx="2.5" fill="#4a3018"/>
 <text x="24" y="176" font-family="Georgia, serif" font-size="10.5" font-style="italic" fill="#CAA15F">bare sand</text>
 <rect x="88" y="167" width="11" height="11" rx="2.5" fill="#4a3018"/>
 <rect x="102" y="167" width="11" height="11" rx="2.5" fill="#8A5A1E"/>
