@@ -118,7 +118,7 @@
   <img src="assets/divider.svg" width="860" alt="divider" />
 </p>
 
-## 📊 The Chronicles of the Desert
+##  The Chronicles of the Desert
 
 <div align="center">
 
@@ -130,7 +130,7 @@
 
 </div>
 
-## Trophies of the Jihad
+## Trophies of Imperium
 
 <div align="center">
 
@@ -152,21 +152,7 @@
 
 ---
 
-> ### 🗝️ **Secret Fremen Knowledge**
-> <details>
-> <summary><i>Only those who know the way of the desert may look.</i></summary>
->
-> **The fastest way to summon Shai-Hulud:** open a terminal and type with rhythm. The worm always comes for the confident.
->
-> **Fremen rule of thumb:** a project without tests is a stillsuit without a filter — it will kill you eventually.
->
-> **Water discipline:** ship small. Conserve your commits like water. One green CI is worth a thousand dry runs.
->
-> **The sleeper must awaken:** coffee. It is coffee. It was always coffee.
-> </details>
 
 
-
----
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
